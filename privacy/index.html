@@ -77,10 +77,13 @@
   <p>We use this to find levels that are too hard, fix problems and decide what to improve. We do not put your name, email address or account ID into these records.</p>
 
   <h3>Crashes and errors</h3>
-  <p>When something goes wrong, Firebase Crashlytics receives a technical report: what failed, device model, system version, an installation ID, the level and screen, and the latest game events. Unity, the engine Pixgo is built with, may also receive error reports with an installation ID and technical details of the device.</p>
+  <p>When something goes wrong, Firebase Crashlytics receives a technical report: what failed, device model, system version, an installation ID, the level and screen, and the latest game events.</p>
 
   <h3>Game settings from the internet</h3>
   <p>Firebase Remote Config lets us change the cards, turns and offers of a level without an update. It receives an installation ID, country, language, time zone, and app and system version. Some players are placed in test groups at random, for example to compare two versions of a feature.</p>
+
+  <h3>Checking the time</h3>
+  <p>If your progress was saved with a later date than your device shows now, the game asks www.google.com for the current time, so that daily cards and challenges work again. Google then sees your IP address. We send nothing about you or your progress.</p>
 
   <h3>Purchases</h3>
   <p>Google Play or the App Store handles the payment under its own privacy policy. We receive the item, the time, the price and currency, and a transaction ID or receipt. We use them to deliver and restore what you bought. Unity’s purchasing service also receives purchase details, device and app IDs, technical device details and your country, to run purchases and report revenue.</p>
@@ -108,9 +111,10 @@
     <tbody>
       <tr><th scope="row">Google (Firebase, Analytics)</th><td>Accounts, cloud save, measurement, crash reports, game settings</td><td><a href="https://firebase.google.com/support/privacy">Firebase privacy</a></td></tr>
       <tr><th scope="row">Google (AdMob)</th><td>Ads. The advertising partners listed in the consent message may also receive data</td><td><a href="https://policies.google.com/privacy">Google privacy policy</a></td></tr>
+      <tr><th scope="row">Google (www.google.com)</th><td>The current time, when the clock of the device was ahead</td><td><a href="https://policies.google.com/privacy">Google privacy policy</a></td></tr>
       <tr><th scope="row">Google Play</th><td>Downloads, payments, ratings, Google sign-in</td><td><a href="https://policies.google.com/privacy">Google privacy policy</a></td></tr>
       <tr><th scope="row">Apple</th><td>Downloads, payments, ratings and Apple sign-in on iPhone and iPad</td><td><a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a></td></tr>
-      <tr><th scope="row">Unity</th><td>Purchases, revenue reports, technical error reports</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity player privacy policy</a></td></tr>
+      <tr><th scope="row">Unity</th><td>Purchases and revenue reports</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity player privacy policy</a></td></tr>
     </tbody>
   </table>
   <p>We may also disclose data when the law requires it, to protect players or our rights, or to a new owner if Pixgo changes hands. A new owner must keep to this policy or tell you about a new one.</p>
